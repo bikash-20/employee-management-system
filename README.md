@@ -1,4 +1,6 @@
 # Employee Management System (EMS Pro)
+<img width="1389" height="915" alt="image" src="https://github.com/user-attachments/assets/48724173-d1aa-4ab5-ac34-3954730f0d26" />
+
 
 A full-stack-style employee management application — React 19 + Vite SPA on the frontend, Node.js + Express + MySQL on the backend. Manages departments, employees, and attendance with full CRUD, an admin portal, a SQL playground, and a PHP/MySQL reference code hub.
 
